@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f3f7;
+  margin: 0;
+  padding: 0;
+}
+.container, .foro-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 2px 10px #0001;
+}
+h1, h2, h3 {
+  color: #315b9b;
+}
+input, select, textarea, button {
+  margin: 8px 0;
+  padding: 8px;
+  font-size: 1em;
+  width: 100%;
+  box-sizing: border-box;
+}
+.btn-primary, button {
+  background: #315b9b;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.btn-secondary {
+  background: #dadada;
+  color: #444;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+th, td {
+  border: 1px solid #d0d0d0;
+  padding: 8px;
+}
+.foro-lista {
+  list-style: none;
+  padding-left: 0;
+}
+.foro-mensaje {
+  border: 1px solid #dadada;
+  border-radius: 4px;
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #f9f9f9;
+}
+.foro-respuesta {
+  margin-left: 36px;
+  background: #eef6fa;
+  border-color: #b2d7f5;
+}
+.foro-acciones {
+  margin-top: 8px;
+}
+.fecha {
+  color: #888;
+  font-size: 0.9em;
+}
+.form-respuesta {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}

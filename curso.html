@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cursos</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Cursos</h2>
+    <div id="listadoCursos"></div>
+    <div id="crearCursoContainer" style="display:none;">
+      <h3>Crear curso</h3>
+      <form id="formCrearCurso">
+        <input type="text" id="codigo" placeholder="Código del curso" required>
+        <input type="text" id="asignatura" placeholder="Asignatura" required>
+        <input type="text" id="numero" placeholder="Número de curso" required>
+        <button type="submit">Crear curso</button>
+      </form>
+    </div>
+    <a href="foro.html" id="foroBtn" style="display:none;">Ir al foro del curso</a>
+    <div id="notasContainer"></div>
+    <a href="../principal.html">Volver</a>
+  </div>
+  <script src="../js/cursos.js"></script>
+</body>
+</html>
