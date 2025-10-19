@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Registro de usuario</h2>
+    <form id="formRegistro">
+      <input type="text" id="usuario" placeholder="Usuario" required>
+      <input type="password" id="clave" placeholder="Contraseña" required>
+      <input type="text" id="nombre" placeholder="Nombre(s)" required>
+      <input type="text" id="apellido" placeholder="Apellido(s)" required>
+      <select id="perfil" required>
+        <option value="">Selecciona perfil</option>
+        <option value="maestro">Maestro</option>
+        <option value="estudiante">Estudiante</option>
+      </select>
+      <button type="submit">Registrar</button>
+    </form>
+    <a href="index.html">Volver</a>
+  </div>
+  <script src="js/registro.js"></script>
+</body>
+</html>
